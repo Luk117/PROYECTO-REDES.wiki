@@ -23,5 +23,9 @@ Poner en práctica todos los conceptos adquiridos durante la asignatura y fortal
 ●Simular y analizar el flujo de datos de los diferentes servicios a través de la reden Packet Tracer.●Sustentar los resultados obtenidos en el proyecto y presentar la documentación y video explicativo de la solución.
 
 
+![image](https://user-images.githubusercontent.com/78616272/168653966-da3d3280-9ffb-4509-99e8-390310569dae.png)
+
+
+
 
 
