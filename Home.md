@@ -1,6 +1,5 @@
 # PROYECTO-REDES
 
-* Lukas Nieto
 
 
 ## Objetivo:
