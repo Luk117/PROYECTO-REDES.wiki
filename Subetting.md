@@ -50,6 +50,13 @@ Tenemos un cable modem conectado al cloud para pasar la informacion y un gateway
 ![image](https://user-images.githubusercontent.com/78616272/169782820-5d86d766-637c-4a67-9576-52507da2bde8.png)
 
 
+
+
+***
+
+
+
+
 # **Subnetting**
 
 
