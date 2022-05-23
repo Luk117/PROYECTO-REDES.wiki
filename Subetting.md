@@ -5,7 +5,7 @@
 
 
 
-# VLAN campus
+## VLAN campus
 
 ![image](https://user-images.githubusercontent.com/78616272/169781807-43e60f9b-a9c2-412c-a109-edba5fc88ca7.png)
 
@@ -30,18 +30,24 @@ En la parte superior contamos con  nodos intermedios siendo los diferentes switc
 ![image](https://user-images.githubusercontent.com/78616272/169782089-274d7e82-836c-4082-ab99-993c812881eb.png)
 
 
-VLAN Servers
+## VLAN Servers
 
 Tenemos un nodo intermedio el cual es un switch conectado a la VLAN y a dos servidores, 1 que actua com servidor web y otro como DNS
 
 ![image](https://user-images.githubusercontent.com/78616272/169782390-681063d5-a4f4-4f6a-b08f-1826e0fcd14a.png)
 
 
-VLAN Wan
+## VLAN Wan
 
 Tenemos los router que interconectan las LAN y el cloud
 
 ![image](https://user-images.githubusercontent.com/78616272/169782472-1dc35b79-01d1-4f32-9090-bf70cbd5cdf3.png)
+
+## IOT
+
+Tenemos un cable modem conectado al cloud para pasar la informacion y un gateway conectado a multiples dispositivos inteligentes
+
+![image](https://user-images.githubusercontent.com/78616272/169782820-5d86d766-637c-4a67-9576-52507da2bde8.png)
 
 
 El paso a seguir después de montar la topología consiste en hacer el subnetting antes de configurar cosas para evitar errores 
