@@ -32,6 +32,11 @@ Esto para vincular ese rando al servidor DHCP
 
 ![image](https://user-images.githubusercontent.com/78616272/169786622-e80a48a3-2dbe-425a-adde-92c6dbcebb8b.png)
 
+5.  Le indicamos a los PC nuevamente que usen DHCP ya que no hace update solo y verificamos que cada equipo tenga su vlan correspondiente asignada automaticamente
+
+![image](https://user-images.githubusercontent.com/78616272/169787029-f0a170c1-d81e-4304-98a4-43cf82a17afc.png)
+
+
 
 
 
