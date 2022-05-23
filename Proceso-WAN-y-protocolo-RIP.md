@@ -16,3 +16,16 @@ R1
 
 ![image](https://user-images.githubusercontent.com/78616272/169791111-23fc3a80-7e5c-46c6-b16a-e474400da568.png)
 
+ISP
+
+![image](https://user-images.githubusercontent.com/78616272/169791386-bcec77b6-ae37-466b-b23d-d1aae7618c80.png)
+
+Despues de esto hay conexion de desde los PC hasta el servdidor
+
+![image](https://user-images.githubusercontent.com/78616272/169791608-23060da4-39a4-4696-8d76-675a357db9ce.png)
+
+
+
+
+
+
