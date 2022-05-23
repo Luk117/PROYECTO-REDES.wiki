@@ -13,3 +13,25 @@ SW4:
 
 ![image](https://user-images.githubusercontent.com/78616272/169784397-994901bc-b3d3-4194-b308-289b07138ecc.png)
 
+2. El proceso continua al hacer trunking en el SW3 en todos los puertos a donde va conectado los switches y el router
+
+![image](https://user-images.githubusercontent.com/78616272/169785208-63a22e32-3465-4360-bef1-bf8b81ec93b1.png)
+
+3. Se realiza el proceso de dividir la interfaz a donde va conectado el switch 3 para asignarle a cada division una vlan y una direccion ip de las cuales hicimos el subnetting para el campus. esto con ayuda del protocolo 802.1Q 
+
+De paso usamos un rango inutilizado para la interfaz general fa0/0  el cual es el 190.34.0.0 (se uso desde el 190.34.1.0 en las vlan)
+
+Esto para vincular ese rando al servidor DHCP 
+
+![image](https://user-images.githubusercontent.com/78616272/169785607-c7070eb3-8695-4b2c-97df-33b320c1e76d.png)
+
+
+4. Configuramos el servidor DHCP desactivando los otros servicios y poniendo las diferentes vlan. adicional indicamos que la ip 190.34.0.0 es el gateway para que reconozca las vlan y pueda asociarlas a cada equipo
+
+![image](https://user-images.githubusercontent.com/78616272/169786575-3c2c849a-16e0-4589-8bad-9ce0445d40f6.png)
+
+![image](https://user-images.githubusercontent.com/78616272/169786622-e80a48a3-2dbe-425a-adde-92c6dbcebb8b.png)
+
+
+
+
