@@ -7,3 +7,12 @@ R1
 ISP
 
 ![image](https://user-images.githubusercontent.com/78616272/169790548-684804c6-a869-4677-badf-91bd6e1c8d94.png)
+
+
+Ahora es necesario poner RIP en todos los router para enviar la tabla de enrutamiento y proveer vias de conexión
+
+
+R1
+
+![image](https://user-images.githubusercontent.com/78616272/169791111-23fc3a80-7e5c-46c6-b16a-e474400da568.png)
+
