@@ -26,13 +26,15 @@ Esto para vincular ese rando al servidor DHCP
 ![image](https://user-images.githubusercontent.com/78616272/169785607-c7070eb3-8695-4b2c-97df-33b320c1e76d.png)
 
 
-4. Configuramos el servidor DHCP desactivando los otros servicios y poniendo las diferentes vlan. adicional indicamos que la ip 190.34.0.0 es el gateway para que reconozca las vlan y pueda asociarlas a cada equipo
+4. Configuramos el servidor DHCP desactivando los otros servicios y poniendo las diferentes vlan. adicional indicamos que la ip 190.34.0.0 es el gateway para que reconozca las vlan y pueda asociarlas a cada equipo. Adicional se indica que cada rango empiece desde el host 2 para cumplir con la cantidad de users necesarios
 
 ![image](https://user-images.githubusercontent.com/78616272/169786575-3c2c849a-16e0-4589-8bad-9ce0445d40f6.png)
 
 ![image](https://user-images.githubusercontent.com/78616272/169786622-e80a48a3-2dbe-425a-adde-92c6dbcebb8b.png)
 
-5.  Le indicamos a los PC nuevamente que usen DHCP ya que no hace update solo y verificamos que cada equipo tenga su vlan correspondiente asignada automaticamente
+5.  Le indicamos a los PC nuevamente que usen DHCP ya que no hace update solo y verificamos que cada equipo tenga su vlan correspondiente asignada automaticamente, EJ: el pc0 que deberia ser de la vlan 55/ServicioTecnico/190.34.1.0
+
+se le asigna automaticamente un numero de host
 
 ![image](https://user-images.githubusercontent.com/78616272/169787029-f0a170c1-d81e-4304-98a4-43cf82a17afc.png)
 
