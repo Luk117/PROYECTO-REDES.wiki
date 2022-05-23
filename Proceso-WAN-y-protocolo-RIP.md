@@ -20,7 +20,7 @@ ISP
 
 ![image](https://user-images.githubusercontent.com/78616272/169791386-bcec77b6-ae37-466b-b23d-d1aae7618c80.png)
 
-Despues de esto hay conexion de desde los PC hasta el servdidor
+Despues de esto hay conexion de desde los PC hasta el servidor
 
 ![image](https://user-images.githubusercontent.com/78616272/169791608-23060da4-39a4-4696-8d76-675a357db9ce.png)
 
