@@ -1,0 +1,9 @@
+Se conectan los routers por medio de las interfaces y correspondientes IP para conectar la lan de server con la de campus con los rangos lan del wan en subnetting
+
+R1
+
+![image](https://user-images.githubusercontent.com/78616272/169790464-d1b936de-c3f3-4f81-9d90-ab54e6ed650c.png)
+
+ISP
+
+![image](https://user-images.githubusercontent.com/78616272/169790548-684804c6-a869-4677-badf-91bd6e1c8d94.png)
