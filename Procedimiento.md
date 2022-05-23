@@ -39,6 +39,20 @@ se le asigna automaticamente un numero de host
 
 ![image](https://user-images.githubusercontent.com/78616272/169787029-f0a170c1-d81e-4304-98a4-43cf82a17afc.png)
 
+Con esto ya se ve una conexion entre VLANs y se puede probar la conexion entre mismas vlan y diferentes
+
+Misma VLAN 
+
+![image](https://user-images.githubusercontent.com/78616272/169788083-664d438f-7c4b-49b1-bbb4-1594d0e2f2bc.png)
+
+Diferente Vlan
+
+![image](https://user-images.githubusercontent.com/78616272/169788304-889e7496-03bf-4ecf-9d9e-159758a710b3.png)
+
+
+
+
+
 
 
 
