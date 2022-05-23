@@ -2,6 +2,6 @@ La practica de este proyecto provee una inmersión en la creación y conexión d
 
 Es necesario saber los comandos pero aprenderlos de memoria requiere practica continua y este laboratorio permitía memorizar algunas cosas.
 
-También se recalca la importancia de un trabajo en equipo ya que como en este caso se realizo por una sola persona al los demás abandonar el proyecto esto trae una gran carga de trabajo la cual evidencia que un trabajo conjunto puede permitir una mejor y mas elaborada red para satisfacer la entidad en cuestión
+También se recalca la importancia de un trabajo en equipo ya que como en este caso al tener abandonos en el equipo de trabajo esto trae una gran carga de trabajo la cual evidencia que un trabajo conjunto puede permitir una mejor y mas elaborada red para satisfacer la entidad en cuestión
 
 La recomendación para mejorar la actividad seria tal vez hacer la practica un poco mas guiada como lo hacen las actividades de los cursos de cisco pero también permitiendo la investigación como fue acá el caso.
