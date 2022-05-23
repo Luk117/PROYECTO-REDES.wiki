@@ -15,3 +15,8 @@ Para los servidores se usan los rangos calculados previamente para servidores
 
 ![image](https://user-images.githubusercontent.com/78616272/169789197-bb9590ad-63f5-4913-a71c-e5ee38ed89eb.png)
 
+3. En el server DNS se le da una ip, se pone el gateway y por ultimo vamos a los servicios, dejamos activo solo el DNS y asociamos una URL con la IP del servidor web
+
+![image](https://user-images.githubusercontent.com/78616272/169789931-a3e975db-7236-43c7-aae3-638604f263b9.png)
+
+
