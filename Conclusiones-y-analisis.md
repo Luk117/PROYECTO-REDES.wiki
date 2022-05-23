@@ -15,3 +15,9 @@ El envio de datos fluye por las vias mas eficientes en vez de dar vueltas
 
 ![image](https://user-images.githubusercontent.com/78616272/169795743-bb3f9a80-1336-428e-9d16-b57d49aa14b1.png)
 
+2. Asi como el DHCP es efectivo en el campus el implementado en la casa es eficiente permitiendo el control de dispositivos por medio de por ejemplo el monitor, permitiendo abrir puertas, encender luces o mas acciones inteligentes que seguro una persona querrá tener en casa. adicionalmente el uso de el SSID permite una conexión entendible para un usuario en casa
+
+![image](https://user-images.githubusercontent.com/78616272/169796985-03deb530-9117-4008-a0da-787d0f161396.png)
+
+3. No lo logre hacer por tiempo :(
+
